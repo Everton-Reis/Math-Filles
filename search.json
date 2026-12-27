@@ -4,35 +4,42 @@
     "href": "index.html",
     "title": "Piauí Math",
     "section": "",
-    "text": "Este é meu espaço para compartilhar coisas de matemática que considero interessantes.\nAqui pretendo reunir problemas, soluções, notas e materiais para estudantes de matemática, especialmente aqueles interessados em olimpíadas universitárias.\n\n\nAlguns dos assuntos que mais me interessam:\n\nÁlgebra Linear\nProbabilidade e Processos Estocásticos\nGeometria (Euclidiana e Diferencial)\nTeoria dos Números\n\n\n\n\nTambém pretendo escrever pequenas notas sobre matemática que estou estudando.\n\n\n\nUma coleção de:\n\nprovas;\nlistas de exercícios;\nlivros (quando permitido);\nartigos;\noutros materiais.\n\n\n\n\n\nEverton Costa Reis (FGV-Emap)\nRodrigo Severo Araujo (FGV-Emap)"
+    "text": "Este é meu espaço para compartilhar problemas, soluções, notas e materiais de matemática, com foco em olimpíadas universitárias."
+  },
+  {
+    "objectID": "index.html#provas",
+    "href": "index.html#provas",
+    "title": "Piauí Math",
+    "section": "Provas",
+    "text": "Provas\nAcervos de olimpíadas e provas anteriores da pós-graduação da FGV EMAp, organizadas por disciplina."
   },
   {
     "objectID": "index.html#olimpíadas",
     "href": "index.html#olimpíadas",
     "title": "Piauí Math",
-    "section": "",
-    "text": "Alguns dos assuntos que mais me interessam:\n\nÁlgebra Linear\nProbabilidade e Processos Estocásticos\nGeometria (Euclidiana e Diferencial)\nTeoria dos Números"
+    "section": "Olimpíadas",
+    "text": "Olimpíadas\nProblemas e materiais de Álgebra, Combinatória, Geometria e Teoria dos Números, além de uma seção de Miscelânea."
   },
   {
-    "objectID": "index.html#notas",
-    "href": "index.html#notas",
+    "objectID": "index.html#semana-olímpica",
+    "href": "index.html#semana-olímpica",
     "title": "Piauí Math",
-    "section": "",
-    "text": "Também pretendo escrever pequenas notas sobre matemática que estou estudando."
+    "section": "Semana Olímpica",
+    "text": "Semana Olímpica\nUm problema ou artigo curto por edição, com ideias úteis para resolver problemas de olimpíada."
   },
   {
-    "objectID": "index.html#materiais",
-    "href": "index.html#materiais",
+    "objectID": "index.html#curiosidades-e-extras",
+    "href": "index.html#curiosidades-e-extras",
     "title": "Piauí Math",
-    "section": "",
-    "text": "Uma coleção de:\n\nprovas;\nlistas de exercícios;\nlivros (quando permitido);\nartigos;\noutros materiais."
+    "section": "Curiosidades e Extras",
+    "text": "Curiosidades e Extras\nResultados curiosos, pequenas demonstrações e leituras complementares da semana."
   },
   {
     "objectID": "index.html#contribuidores",
     "href": "index.html#contribuidores",
     "title": "Piauí Math",
-    "section": "",
-    "text": "Everton Costa Reis (FGV-Emap)\nRodrigo Severo Araujo (FGV-Emap)"
+    "section": "Contribuidores",
+    "text": "Contribuidores\n\nEverton Costa Reis (FGV-Emap)\nRodrigo Severo Araujo (FGV-Emap)"
   },
   {
     "objectID": "problemas/invariantes.html",
@@ -56,32 +63,46 @@
     "text": "…\n\n\n…"
   },
   {
+    "objectID": "olimpiadas/index.html",
+    "href": "olimpiadas/index.html",
+    "title": "Olimpíadas",
+    "section": "",
+    "text": "Problemas, técnicas e materiais para quem estuda para olimpíadas de matemática."
+  },
+  {
+    "objectID": "olimpiadas/index.html#áreas",
+    "href": "olimpiadas/index.html#áreas",
+    "title": "Olimpíadas",
+    "section": "Áreas",
+    "text": "Áreas\n\nÁlgebra — equações, polinômios e desigualdades.\nCombinatória — contagem, invariantes e grafos.\nGeometria — ângulos, semelhança e circunferências.\nTeoria dos Números — divisibilidade, congruências e equações diofantinas.\nMiscelânea — problemas e materiais variados, de probabilidade a análise.\n\nPara praticar com uma prova completa, consulte o acervo de provas de olimpíadas."
+  },
+  {
+    "objectID": "olimpiadas/miscelania.html",
+    "href": "olimpiadas/miscelania.html",
+    "title": "Miscelânea",
+    "section": "",
+    "text": "Um sorteio justo com uma moeda viciada — um problema curto de probabilidade.\nNotas de matemática — materiais de estudo, incluindo notas de equações diferenciais ordinárias."
+  },
+  {
     "objectID": "olimpiadas/grafos.html",
     "href": "olimpiadas/grafos.html",
     "title": "Teoria dos Grafos",
     "section": "",
-    "text": "Algumas notas e problemas interessantes de teoria dos grafos.\n\n\nUm grafo \\(G=(V,E)\\) é euleriano quando…\n\\[\n\\sum_{v\\in V}d(v)=2|E|.\n\\]\nEssa identidade é uma das ferramentas mais básicas em problemas envolvendo graus dos vértices."
+    "text": "Algumas notas e problemas interessantes de teoria dos grafos.\n\n\nUm grafo \\(G=(V,E)\\) é euleriano quando admite um percurso fechado que passa por cada aresta exatamente uma vez.\nEm qualquer grafo não direcionado, cada aresta contribui duas unidades para a soma dos graus. Logo,\n\\[\n\\sum_{v\\in V}d(v)=2|E|.\n\\]\nEssa identidade é uma das ferramentas mais básicas em problemas envolvendo graus dos vértices."
   },
   {
     "objectID": "olimpiadas/grafos.html#grafos-eulerianos",
     "href": "olimpiadas/grafos.html#grafos-eulerianos",
     "title": "Teoria dos Grafos",
     "section": "",
-    "text": "Um grafo \\(G=(V,E)\\) é euleriano quando…\n\\[\n\\sum_{v\\in V}d(v)=2|E|.\n\\]\nEssa identidade é uma das ferramentas mais básicas em problemas envolvendo graus dos vértices."
+    "text": "Um grafo \\(G=(V,E)\\) é euleriano quando admite um percurso fechado que passa por cada aresta exatamente uma vez.\nEm qualquer grafo não direcionado, cada aresta contribui duas unidades para a soma dos graus. Logo,\n\\[\n\\sum_{v\\in V}d(v)=2|E|.\n\\]\nEssa identidade é uma das ferramentas mais básicas em problemas envolvendo graus dos vértices."
   },
   {
-    "objectID": "materiais/index.html#provas-antigas",
-    "href": "materiais/index.html#provas-antigas",
-    "title": "Materiais",
-    "section": "Provas Antigas",
-    "text": "Provas Antigas\n\nProcessos Estocásticos\n\nNotas de Processos Estocásticos do Yuri\n\nOutras notas, como exercícios, estão no site do Yuri.\n\nA1\n\nProva A1 2026\nProva A1 2025\nProva A1 2024\nProva A1 2023\nProva A1 Mestrado 2020\n\n\n\nA2\n\nProva A2 2026\nProva A2 2025\nProva A2 2024\nProva A2 2023\nProva A2 Doutorado 2020\nProva A2 Mestrado 2020\n\n\n\n\nProbabilidade\n\nA1\n\nProva A1 2026\nProva A1 2025\nGab_A1_2025\n\n\n\nA2\n\nProva A2 2026\n\nEm 2025 o professor foi o Matheus Secco, as listas de exercício se encontram no site pessoal dele.\n\n\n\nAnálise Real\n\nA1\n\nProva A1 2023\nProva A1 2024\n\n\n\nA2\nEle repetiu a mesma prova em 2026, 2025 e 2024.\n\nProva A1 2025\n\n\n\n\nAnálise no \\(R^n\\)\n\nA1\n\nProva A1 2025\nGabarito A1 2025\nProva A1 2024\n\n\n\nA2\n\nProva A2 2025 (Com Gabarito)\n\n\n\nProva Supletiva\n\nProva As 2025\n\n\n\n\nAnálise Funcional (Fundamentos/Avançada)\n\nA1\n\nProva A1 2026\nProva A1 2026 Gabarito\nProva A1 2025\nProva A1 2024\nProva A1 2023\nProva A1 2022\nProva A1 2022 - Extra\n\n\n\nA2\n\nProva A2 2023\nProva A2 2022\n\n\n\n\nOtimização\n\nProva Única\n\nProva Única 2026\nProva Única 2025\n\n\n\n\nAlgebra Linear\n\nA1\n\nProva A1 2025\nProva A1 2024\nProva A1 2023\nProva A1 2022\n\n\n\nA2\n\nProva A2 2026\nProva A2 2025\nProva A2 2024\n\n\n\n\nTeoria da Medida\n\nA1\n\nProva A1 2026\nProva A1 2025\nProva A1 2024\nProva A1 2023\nProva A1 2019\n\nEm 2019 o professor não foi o Bernardo, como é possível notar.\n\n\nA2\n\nProva A2 2026 (Data errada, ignore)\nProva A2 2025\nProva A2 2024\nProva A2 2023\n\n\n\nProva 3\n\nProva P3 2025"
-  },
-  {
-    "objectID": "sobre/index.html",
-    "href": "sobre/index.html",
-    "title": "Sobre o Site",
+    "objectID": "semanal/index.html",
+    "href": "semanal/index.html",
+    "title": "Semana Olímpica",
     "section": "",
-    "text": "Motivação e objetivos do site\n\n\nContribuidores\n\n\nFormas de Contribuir\n\n\nContatos\nCaso queira tirar dúvidas, mandar sugestões e/ou ter seu material aqui, mande um e-mail que nossa equipe irá responder.\n\neverton.costa33333@gmail.com\n\n\n\nBiográfia do criador"
+    "text": "Um problema ou artigo curto por edição, inspirado em olimpíadas de matemática.\n\n\n\n\n\n\n\n\n\nA última entrada do quadro\n\n\n\nUm problema de invariantes em que somar 1 a cada número simplifica a operação.\n\n\n\n\n\n\n27 de dez. de 2026\n\n\n\n\n\nSem itens correspondentes"
   },
   {
     "objectID": "notas/index.html",
@@ -91,31 +112,122 @@
     "text": "Aqui é onde o “brio” se cria!\nAqui tem notas de sobre tudo, desde como caçar um coelho eficientemente até a otimização de gasolina do Optmus Prime.\nVou reunir notas sobre tudo aquilo que considerar legal e útil para quem quer ler.\nPara não deixar vazio, segue minhas notas de E.D.O, muito baseadas nas aulas que tive e no Livro do Boyce.\n\nNotas de Equações Diferenciais Ordinarias (EDO)"
   },
   {
-    "objectID": "olimpiadas/index.html",
-    "href": "olimpiadas/index.html",
-    "title": "Olimpíadas",
+    "objectID": "extras/edicoes/moeda-viciada.html",
+    "href": "extras/edicoes/moeda-viciada.html",
+    "title": "Um sorteio justo com uma moeda viciada",
     "section": "",
-    "text": "Aqui reúno problemas e ideias relacionados a olimpíadas universitárias.\nEm breve vai ter coisa legal aqui, aguardem…"
+    "text": "Você precisa decidir quem começa um jogo. Só tem uma moeda viciada e desconhece a probabilidade de sair cara. Ainda é possível dar a cada jogador a mesma chance de começar.\nJogue a moeda duas vezes. Se sair cara e depois coroa, começa o primeiro jogador. Se sair coroa e depois cara, começa o segundo. Se os resultados forem iguais, descarte o par e repita.\nSuponha que os lançamentos sejam independentes e que a probabilidade de cara seja sempre \\(p\\), com \\(0&lt;p&lt;1\\). Os pares que decidem o sorteio têm probabilidades iguais, pois \\(p(1-p)=(1-p)p\\). A probabilidade de decidir em cada tentativa é \\(2p(1-p)&gt;0\\). Assim, o sorteio termina com probabilidade \\(1\\) e dá a cada jogador a mesma chance de começar."
   },
   {
-    "objectID": "olimpiadas/index.html#áreas",
-    "href": "olimpiadas/index.html#áreas",
-    "title": "Olimpíadas",
-    "section": "Áreas",
-    "text": "Áreas\n\nÁlgebra\nCombinatória\nGeometria\nTeoria dos Números\nTeoria dos Grafos"
+    "objectID": "provas/index.html",
+    "href": "provas/index.html",
+    "title": "Provas",
+    "section": "",
+    "text": "Provas e soluções de edições anteriores de competições universitárias."
+  },
+  {
+    "objectID": "provas/index.html#provas-de-olimpíadas",
+    "href": "provas/index.html#provas-de-olimpíadas",
+    "title": "Provas",
+    "section": "",
+    "text": "Provas e soluções de edições anteriores de competições universitárias."
+  },
+  {
+    "objectID": "provas/index.html#provas-da-pós-graduação-da-fgv-emap",
+    "href": "provas/index.html#provas-da-pós-graduação-da-fgv-emap",
+    "title": "Provas",
+    "section": "Provas da pós-graduação da FGV EMAp",
+    "text": "Provas da pós-graduação da FGV EMAp\nProvas e gabaritos organizados por disciplina, avaliação e ano."
+  },
+  {
+    "objectID": "sobre/index.html",
+    "href": "sobre/index.html",
+    "title": "Sobre o Site",
+    "section": "",
+    "text": "Motivação e objetivos do site\n\n\nContribuidores\n\n\nFormas de Contribuir\n\n\nContatos\nCaso queira tirar dúvidas, mandar sugestões e/ou ter seu material aqui, mande um e-mail que nossa equipe irá responder.\n\neverton.costa33333@gmail.com\n\n\n\nBiográfia do criador"
+  },
+  {
+    "objectID": "materiais/index.html",
+    "href": "materiais/index.html",
+    "title": "Provas da pós-graduação da FGV EMAp",
+    "section": "",
+    "text": "Provas e gabaritos organizados por disciplina, avaliação e ano."
+  },
+  {
+    "objectID": "materiais/index.html#provas-antigas",
+    "href": "materiais/index.html#provas-antigas",
+    "title": "Provas da pós-graduação da FGV EMAp",
+    "section": "Provas antigas",
+    "text": "Provas antigas\n\nProcessos Estocásticos\n\nNotas de Processos Estocásticos do Yuri\n\nOutras notas, como exercícios, estão no site do Yuri.\n\nA1\n\nProva A1 2026\nProva A1 2025\nProva A1 2024\nProva A1 2023\nProva A1 Mestrado 2020\n\n\n\nA2\n\nProva A2 2026\nProva A2 2025\nProva A2 2024\nProva A2 2023\nProva A2 Doutorado 2020\nProva A2 Mestrado 2020\n\n\n\n\nProbabilidade\n\nA1\n\nProva A1 2026\nProva A1 2025\nGabarito A1 2025\n\n\n\nA2\n\nProva A2 2026\n\nEm 2025 o professor foi o Matheus Secco, as listas de exercício se encontram no site pessoal dele.\n\n\n\nAnálise Real\n\nA1\n\nProva A1 2023\nProva A1 2024\n\n\n\nA2\nEle repetiu a mesma prova em 2026, 2025 e 2024.\n\nProva A2 2025\n\n\n\n\nAnálise no \\(\\mathbb{R}^n\\)\n\nA1\n\nProva A1 2025\nGabarito A1 2025\nProva A1 2024\n\n\n\nA2\n\nProva A2 2025 (Com Gabarito)\n\n\n\nProva Supletiva\n\nProva As 2025\n\n\n\n\nAnálise Funcional (Fundamentos/Avançada)\n\nA1\n\nProva A1 2026\nProva A1 2026 Gabarito\nProva A1 2025\nProva A1 2024\nProva A1 2023\nProva A1 2022\nProva A1 2022 - Extra\n\n\n\nA2\n\nProva A2 2023\nProva A2 2022\n\n\n\n\nOtimização\n\nProva Única\n\nProva Única 2026\nProva Única 2025\n\n\n\n\nÁlgebra Linear\n\nA1\n\nProva A1 2025\nProva A1 2024\nProva A1 2023\nProva A1 2022\n\n\n\nA2\n\nProva A2 2026\nProva A2 2025\nProva A2 2024\n\n\n\n\nTeoria da Medida\n\nA1\n\nProva A1 2026\nProva A1 2025\nProva A1 2024\nProva A1 2023\nProva A1 2019\n\nEm 2019 o professor não foi o Bernardo, como é possível notar.\n\n\nA2\n\nProva A2 2026 (Data errada, ignore)\nProva A2 2025\nProva A2 2024\nProva A2 2023\n\n\n\nProva 3\n\nProva P3 2025"
+  },
+  {
+    "objectID": "provas/olimpiadas.html",
+    "href": "provas/olimpiadas.html",
+    "title": "Provas de olimpíadas",
+    "section": "",
+    "text": "Acervo da Olimpíada Brasileira de Matemática (OBM) — inclui as provas e gabaritos do nível universitário e, na seção de competições internacionais, provas da Competição Ibero-americana de Matemática Universitária (CIIM).\nInternational Mathematics Competition for University Students (IMC) — problemas e soluções por edição, em inglês."
+  },
+  {
+    "objectID": "extras/index.html",
+    "href": "extras/index.html",
+    "title": "Curiosidades e Extras da Semana",
+    "section": "",
+    "text": "Resultados curiosos, pequenas demonstrações e leituras para explorar ao longo da semana.\n\n\n\n\n\n\n\n\n\nUm sorteio justo com uma moeda viciada\n\n\n\nComo usar uma moeda viciada para decidir quem começa um jogo com chances iguais.\n\n\n\n\n\n\n27 de dez. de 2026\n\n\n\n\n\nSem itens correspondentes"
+  },
+  {
+    "objectID": "semanal/edicoes/ultima-entrada-do-quadro.html",
+    "href": "semanal/edicoes/ultima-entrada-do-quadro.html",
+    "title": "A última entrada do quadro",
+    "section": "",
+    "text": "Escreva no quadro os inteiros de \\(1\\) a \\(2026\\). Em cada passo, escolha duas entradas \\(a\\) e \\(b\\), apague-as e escreva \\(a+b+ab\\) no lugar. Repita até restar uma única entrada.\nProblema. Mostre que o resultado independe da ordem das escolhas e determine o valor final.\n\n\nDica\n\nSome \\(1\\) à expressão \\(a+b+ab\\) e fatore.\n\n\n\nSolução\n\nConsidere o produto dos números do quadro depois de somar \\(1\\) a cada entrada. Em um passo, os fatores \\((a+1)(b+1)\\) são substituídos por \\(a+b+ab+1\\). Como\n\\[\na+b+ab+1=(a+1)(b+1),\n\\]\no produto permanece constante. No início, ele vale \\(2\\cdot3\\cdots2027=2027!\\). Quando resta apenas \\(x\\), o mesmo produto vale \\(x+1\\). Portanto, \\(x=2027!-1\\) para qualquer ordem de escolhas."
+  },
+  {
+    "objectID": "olimpiadas/geometria.html",
+    "href": "olimpiadas/geometria.html",
+    "title": "Geometria",
+    "section": "",
+    "text": "No triângulo \\(ABC\\), seja \\(M\\) o ponto médio de \\(BC\\). Prove que \\(ABC\\) é retângulo em \\(A\\) se, e somente se, \\(AM=BC/2\\).\n\n\nDica\n\nCompare as distâncias de \\(M\\) aos três vértices e use o teorema de Tales sobre o ângulo inscrito em uma semicircunferência."
+  },
+  {
+    "objectID": "olimpiadas/geometria.html#um-problema-de-aquecimento",
+    "href": "olimpiadas/geometria.html#um-problema-de-aquecimento",
+    "title": "Geometria",
+    "section": "",
+    "text": "No triângulo \\(ABC\\), seja \\(M\\) o ponto médio de \\(BC\\). Prove que \\(ABC\\) é retângulo em \\(A\\) se, e somente se, \\(AM=BC/2\\).\n\n\nDica\n\nCompare as distâncias de \\(M\\) aos três vértices e use o teorema de Tales sobre o ângulo inscrito em uma semicircunferência."
+  },
+  {
+    "objectID": "olimpiadas/algebra.html",
+    "href": "olimpiadas/algebra.html",
+    "title": "Álgebra",
+    "section": "",
+    "text": "A última entrada do quadro — uma fatoração revela a quantidade que permanece constante a cada operação."
+  },
+  {
+    "objectID": "olimpiadas/combinatoria.html",
+    "href": "olimpiadas/combinatoria.html",
+    "title": "Combinatória",
+    "section": "",
+    "text": "Teoria dos Grafos — graus dos vértices e grafos eulerianos.\nA última entrada do quadro — um problema sobre invariantes."
+  },
+  {
+    "objectID": "olimpiadas/teoria-dos-numeros.html",
+    "href": "olimpiadas/teoria-dos-numeros.html",
+    "title": "Teoria dos Números",
+    "section": "",
+    "text": "Determine todos os inteiros positivos \\(n\\) para os quais \\(n+1\\) divide \\(n^2+5\\).\n\n\nDica\n\nCalcule o resto de \\(n^2+5\\) módulo \\(n+1\\) usando \\(n\\equiv -1\\pmod{n+1}\\)."
+  },
+  {
+    "objectID": "olimpiadas/teoria-dos-numeros.html#um-problema-de-aquecimento",
+    "href": "olimpiadas/teoria-dos-numeros.html#um-problema-de-aquecimento",
+    "title": "Teoria dos Números",
+    "section": "",
+    "text": "Determine todos os inteiros positivos \\(n\\) para os quais \\(n+1\\) divide \\(n^2+5\\).\n\n\nDica\n\nCalcule o resto de \\(n^2+5\\) módulo \\(n+1\\) usando \\(n\\equiv -1\\pmod{n+1}\\)."
   },
   {
     "objectID": "problemas/index.html",
     "href": "problemas/index.html",
     "title": "Problemas Variados",
     "section": "",
-    "text": "Teoria dos Números &gt;&gt;&gt;&gt;&gt;&gt; all\n(Aceitem!)"
-  },
-  {
-    "objectID": "problemas/index.html#a-única-verdade",
-    "href": "problemas/index.html#a-única-verdade",
-    "title": "Problemas Variados",
-    "section": "",
-    "text": "Teoria dos Números &gt;&gt;&gt;&gt;&gt;&gt; all\n(Aceitem!)"
+    "text": "Encontre problemas por assunto em Olimpíadas, problemas e materiais variados em Miscelânea e as edições da Semana Olímpica."
   }
 ]
