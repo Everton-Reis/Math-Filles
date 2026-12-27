@@ -1,17 +1,16 @@
 ---
 title: "Olimpíadas"
+toc: false
 ---
 
-### Olimpíadas de Matemática
-
-Aqui reúno problemas e ideias relacionados a olimpíadas universitárias.
-
-Em breve vai ter coisa legal aqui, aguardem...
+Problemas, técnicas e materiais para quem estuda para olimpíadas de matemática.
 
 ## Áreas
 
-- [Álgebra](algebra.qmd)
-- [Combinatória](combinatoria.qmd)
-- [Geometria](geometria.qmd)
-- [Teoria dos Números](teoria-dos-numeros.qmd)
-- [Teoria dos Grafos](grafos.qmd)
+- [Álgebra](algebra.qmd) — equações, polinômios e desigualdades.
+- [Combinatória](combinatoria.qmd) — contagem, invariantes e grafos.
+- [Geometria](geometria.qmd) — ângulos, semelhança e circunferências.
+- [Teoria dos Números](teoria-dos-numeros.qmd) — divisibilidade, congruências e equações diofantinas.
+- [Miscelânea](miscelania.qmd) — problemas e materiais variados, de probabilidade a análise.
+
+Para praticar com uma prova completa, consulte o [acervo de provas de olimpíadas](../provas/olimpiadas.qmd).

@@ -1,0 +1,15 @@
+---
+title: "Geometria"
+toc: false
+---
+
+## Um problema de aquecimento
+
+No triângulo $ABC$, seja $M$ o ponto médio de $BC$. Prove que $ABC$ é retângulo em $A$ se, e somente se, $AM=BC/2$.
+
+<details>
+<summary>Dica</summary>
+
+Compare as distâncias de $M$ aos três vértices e use o teorema de Tales sobre o ângulo inscrito em uma semicircunferência.
+
+</details>

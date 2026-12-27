@@ -1,6 +1,8 @@
 project:
   type: website
 
+lang: pt-BR
+
 website:
   title: "Piauí Math"
 
@@ -9,17 +11,35 @@ website:
       - href: index.qmd
         text: Início
 
-      - href: olimpiadas/index.qmd
-        text: Olimpíadas
+      - text: Provas
+        menu:
+          - href: provas/index.qmd
+            text: Acervo de provas
+          - href: provas/olimpiadas.qmd
+            text: Provas de olimpíadas
+          - href: materiais/index.qmd
+            text: Pós-graduação da FGV EMAp
 
-      - href: problemas/index.qmd
-        text: Problemas
+      - text: Olimpíadas
+        menu:
+          - href: olimpiadas/index.qmd
+            text: Visão geral
+          - href: olimpiadas/algebra.qmd
+            text: Álgebra
+          - href: olimpiadas/combinatoria.qmd
+            text: Combinatória
+          - href: olimpiadas/geometria.qmd
+            text: Geometria
+          - href: olimpiadas/teoria-dos-numeros.qmd
+            text: Teoria dos Números
+          - href: olimpiadas/miscelania.qmd
+            text: Miscelânea
 
-      - href: notas/index.qmd
-        text: Notas
+      - href: semanal/index.qmd
+        text: Semana Olímpica
 
-      - href: materiais/index.qmd
-        text: Materiais
+      - href: extras/index.qmd
+        text: Curiosidades e Extras
 
       - href: sobre/index.qmd
         text: Sobre

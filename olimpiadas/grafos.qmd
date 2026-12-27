@@ -8,7 +8,9 @@ Algumas notas e problemas interessantes de teoria dos grafos.
 
 ## Grafos Eulerianos
 
-Um grafo $G=(V,E)$ é euleriano quando...
+Um grafo $G=(V,E)$ é euleriano quando admite um percurso fechado que passa por cada aresta exatamente uma vez.
+
+Em qualquer grafo não direcionado, cada aresta contribui duas unidades para a soma dos graus. Logo,
 
 $$
 \sum_{v\in V}d(v)=2|E|.

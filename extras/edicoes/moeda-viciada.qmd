@@ -1,0 +1,12 @@
+---
+title: "Um sorteio justo com uma moeda viciada"
+date: 2026-12-27
+description: "Como usar uma moeda viciada para decidir quem começa um jogo com chances iguais."
+toc: false
+---
+
+Você precisa decidir quem começa um jogo. Só tem uma moeda viciada e desconhece a probabilidade de sair cara. Ainda é possível dar a cada jogador a mesma chance de começar.
+
+Jogue a moeda duas vezes. Se sair cara e depois coroa, começa o primeiro jogador. Se sair coroa e depois cara, começa o segundo. Se os resultados forem iguais, descarte o par e repita.
+
+Suponha que os lançamentos sejam independentes e que a probabilidade de cara seja sempre $p$, com $0<p<1$. Os pares que decidem o sorteio têm probabilidades iguais, pois $p(1-p)=(1-p)p$. A probabilidade de decidir em cada tentativa é $2p(1-p)>0$. Assim, o sorteio termina com probabilidade $1$ e dá a cada jogador a mesma chance de começar.

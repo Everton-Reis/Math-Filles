@@ -1,35 +1,25 @@
 ---
 title: "Piauí Math"
+toc: false
 ---
 
-# Olá!
+Este é meu espaço para compartilhar problemas, soluções, notas e materiais de matemática, com foco em olimpíadas universitárias.
 
-Este é meu espaço para compartilhar coisas de matemática que considero interessantes.
+## [Provas](provas/index.qmd)
 
-Aqui pretendo reunir problemas, soluções, notas e materiais para estudantes de matemática, especialmente aqueles interessados em olimpíadas universitárias.
+Acervos de olimpíadas e provas anteriores da pós-graduação da FGV EMAp, organizadas por disciplina.
 
-## Olimpíadas
+## [Olimpíadas](olimpiadas/index.qmd)
 
-Alguns dos assuntos que mais me interessam:
+Problemas e materiais de Álgebra, Combinatória, Geometria e Teoria dos Números, além de uma seção de Miscelânea.
 
-- Álgebra Linear
-- Probabilidade e Processos Estocásticos
-- Geometria (Euclidiana e Diferencial)
-- Teoria dos Números
+## [Semana Olímpica](semanal/index.qmd)
 
-## Notas
+Um problema ou artigo curto por edição, com ideias úteis para resolver problemas de olimpíada.
 
-Também pretendo escrever pequenas notas sobre matemática que estou estudando.
+## [Curiosidades e Extras](extras/index.qmd)
 
-## Materiais
-
-Uma coleção de:
-
-- provas;
-- listas de exercícios;
-- livros (quando permitido);
-- artigos;
-- outros materiais.
+Resultados curiosos, pequenas demonstrações e leituras complementares da semana.
 
 ## Contribuidores 
 

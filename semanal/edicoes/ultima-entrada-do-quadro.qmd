@@ -1,0 +1,30 @@
+---
+title: "A última entrada do quadro"
+date: 2026-12-27
+description: "Um problema de invariantes em que somar 1 a cada número simplifica a operação."
+toc: false
+---
+
+Escreva no quadro os inteiros de $1$ a $2026$. Em cada passo, escolha duas entradas $a$ e $b$, apague-as e escreva $a+b+ab$ no lugar. Repita até restar uma única entrada.
+
+**Problema.** Mostre que o resultado independe da ordem das escolhas e determine o valor final.
+
+<details>
+<summary>Dica</summary>
+
+Some $1$ à expressão $a+b+ab$ e fatore.
+
+</details>
+
+<details>
+<summary>Solução</summary>
+
+Considere o produto dos números do quadro depois de somar $1$ a cada entrada. Em um passo, os fatores $(a+1)(b+1)$ são substituídos por $a+b+ab+1$. Como
+
+$$
+a+b+ab+1=(a+1)(b+1),
+$$
+
+o produto permanece constante. No início, ele vale $2\cdot3\cdots2027=2027!$. Quando resta apenas $x$, o mesmo produto vale $x+1$. Portanto, $x=2027!-1$ para qualquer ordem de escolhas.
+
+</details>

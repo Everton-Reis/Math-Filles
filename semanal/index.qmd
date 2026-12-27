@@ -1,0 +1,10 @@
+---
+title: "Semana Olímpica"
+toc: false
+listing:
+  contents: "edicoes/*.qmd"
+  sort: "date desc"
+  fields: [date, title, description]
+---
+
+Um problema ou artigo curto por edição, inspirado em olimpíadas de matemática.

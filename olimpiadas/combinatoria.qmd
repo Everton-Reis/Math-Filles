@@ -1,0 +1,7 @@
+---
+title: "Combinatória"
+toc: false
+---
+
+- [Teoria dos Grafos](grafos.qmd) — graus dos vértices e grafos eulerianos.
+- [A última entrada do quadro](../semanal/edicoes/ultima-entrada-do-quadro.qmd) — um problema sobre invariantes.

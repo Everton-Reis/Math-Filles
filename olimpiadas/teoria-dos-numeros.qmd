@@ -1,0 +1,15 @@
+---
+title: "Teoria dos Números"
+toc: false
+---
+
+## Um problema de aquecimento
+
+Determine todos os inteiros positivos $n$ para os quais $n+1$ divide $n^2+5$.
+
+<details>
+<summary>Dica</summary>
+
+Calcule o resto de $n^2+5$ módulo $n+1$ usando $n\equiv -1\pmod{n+1}$.
+
+</details>

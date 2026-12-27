@@ -1,0 +1,10 @@
+---
+title: "Curiosidades e Extras da Semana"
+toc: false
+listing:
+  contents: "edicoes/*.qmd"
+  sort: "date desc"
+  fields: [date, title, description]
+---
+
+Resultados curiosos, pequenas demonstrações e leituras para explorar ao longo da semana.

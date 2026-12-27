@@ -1,0 +1,7 @@
+---
+title: "Provas de olimpíadas"
+toc: false
+---
+
+- [Acervo da Olimpíada Brasileira de Matemática (OBM)](https://www.obm.org.br/como-se-preparar/provas-e-gabaritos/) — inclui as provas e gabaritos do nível universitário e, na seção de competições internacionais, provas da Competição Ibero-americana de Matemática Universitária (CIIM).
+- [International Mathematics Competition for University Students (IMC)](https://www.imc-math.org.uk/?item=archive) — problemas e soluções por edição, em inglês.

@@ -1,0 +1,6 @@
+---
+title: "Álgebra"
+toc: false
+---
+
+- [A última entrada do quadro](../semanal/edicoes/ultima-entrada-do-quadro.qmd) — uma fatoração revela a quantidade que permanece constante a cada operação.

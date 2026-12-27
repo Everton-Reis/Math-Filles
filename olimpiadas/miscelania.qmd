@@ -1,0 +1,7 @@
+---
+title: "Miscelânea"
+toc: false
+---
+
+- [Um sorteio justo com uma moeda viciada](../extras/edicoes/moeda-viciada.qmd) — um problema curto de probabilidade.
+- [Notas de matemática](../notas/index.qmd) — materiais de estudo, incluindo notas de equações diferenciais ordinárias.

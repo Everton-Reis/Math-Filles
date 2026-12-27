@@ -1,0 +1,12 @@
+---
+title: "Provas"
+toc: false
+---
+
+## [Provas de olimpíadas](olimpiadas.qmd)
+
+Provas e soluções de edições anteriores de competições universitárias.
+
+## [Provas da pós-graduação da FGV EMAp](../materiais/index.qmd)
+
+Provas e gabaritos organizados por disciplina, avaliação e ano.

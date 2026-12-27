@@ -1,9 +1,6 @@
 ---
 title: "Problemas Variados"
+toc: false
 ---
 
-## A única verdade
-
-Teoria dos Números >>>>>> all
-
-(Aceitem!)
+Encontre problemas por assunto em [Olimpíadas](../olimpiadas/index.qmd), problemas e materiais variados em [Miscelânea](../olimpiadas/miscelania.qmd) e as edições da [Semana Olímpica](../semanal/index.qmd).
